@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx node-pre-gyp:*)",
+      "Bash(node:*)",
+      "Bash(npm test:*)"
+    ]
+  }
+}
