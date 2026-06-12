@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(node -e \"try{require\\(''sqlite3''\\);console.log\\(''sqlite3: OK''\\)}catch\\(e\\){console.log\\(''sqlite3: FAIL ->'',e.message\\)}\")",
+      "Bash(node -e \"try{require\\(''express-session''\\);console.log\\(''express-session: OK''\\)}catch\\(e\\){console.log\\(''express-session: MISSING ->'',e.message\\)}\")",
+      "Bash(node:*)",
+      "Bash(mkdir -p node_modules/sqlite3/lib/binding/napi-v6-win32-unknown-x64)",
+      "Bash(cp \"E:\\\\claudeCoding\\\\repos\\\\w8\\\\node_modules\\\\sqlite3\\\\lib\\\\binding\\\\napi-v6-win32-unknown-x64\\\\node_sqlite3.node\" node_modules/sqlite3/lib/binding/napi-v6-win32-unknown-x64/node_sqlite3.node)",
+      "Bash(npm test:*)"
+    ]
+  }
+}
